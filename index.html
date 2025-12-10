@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delícia Gelada - A Melhor Sorveteria da Cidade</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <i class="fas fa-ice-cream"></i>
+                        <span>Delícia Gelada</span>
+                    </div>
+                    
+                    <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#home" class="nav-link">Início</a></li>
+                        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                        <li><a href="#cardapio" class="nav-link">Cardápio</a></li>
+                        <li><a href="#localizacao" class="nav-link">Localização</a></li>
+                        <li><a href="#contato" class="nav-link">Contato</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Delícia Gelada</h1>
+            <p class="hero-subtitle">Sabores que derretem seu coração</p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/553438411345?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido" target="_blank" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Fazer Pedido</a>
+                <a href="#cardapio" class="btn btn-primary">Ver Cardápio</a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2 class="section-title">Sobre Nós</h2>
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <p>Há mais de 15 anos trazendo os melhores sorvetes artesanais para você e sua família. Nossa paixão é criar momentos especiais através de sabores únicos e inesquecíveis.</p>
+                    <p>Utilizamos apenas ingredientes premium e receitas exclusivas, garantindo a melhor experiência em cada colherada.</p>
+                </div>
+                <div class="sobre-features">
+                    <div class="feature">
+                        <i class="fas fa-award"></i>
+                        <h3>Qualidade Premium</h3>
+                        <p>Ingredientes selecionados</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-heart"></i>
+                        <h3>Feito com Amor</h3>
+                        <p>Receitas artesanais</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-leaf"></i>
+                        <h3>100% Natural</h3>
+                        <p>Sem conservantes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Por Que Visitar -->
+    <section id="por-que-visitar" class="por-que-visitar">
+        <div class="container">
+            <h2 class="section-title">Por Que Visitar a Delícia Gelada?</h2>
+            <div class="beneficios-grid">
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-ice-cream"></i>
+                    </div>
+                    <h3>Variedade de Sabores</h3>
+                    <p>Mais de 20 sabores diferentes para você escolher! Desde os clássicos até os mais criativos e inovadores. Sempre há algo novo para descobrir!</p>
+                </div>
+
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Ingredientes Naturais</h3>
+                    <p>Usamos apenas ingredientes frescos e de alta qualidade. Sem conservantes, corantes artificiais ou aditivos prejudiciais à saúde.</p>
+                </div>
+
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Atendimento Caloroso</h3>
+                    <p>Nossa equipe é treinada para oferecer o melhor atendimento. Vindo você sozinho ou acompanhado, sempre será bem-vindo!</p>
+                </div>
+
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Ambiente Aconchegante</h3>
+                    <p>Loja climatizada, decoração moderna e ambiente perfeito para aproveitar momentos especiais com família e amigos.</p>
+                </div>
+
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Feito com Amor</h3>
+                    <p>Cada produto é preparado com dedicação e carinho. Montamos personalizando conforme seu gosto e preferência.</p>
+                </div>
+
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Melhor Relação Custo x Benefício</h3>
+                    <p>Preços justos e competitivos! Qualidade premium sem gastar uma fortuna. Sorvete artesanal ao alcance de todos!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cardápio -->
+    <section id="cardapio" class="cardapio">
+        <div class="cardapio-overlay"></div>
+        <div class="container">
+            <h2 class="section-title white">Nosso Cardápio</h2>
+            <div class="cardapio-grid">
+                <!-- 1. Açai -->
+                <div class="cardapio-item">
+                    <div class="cardapio-image">
+                        <img src="acai.png" alt="Açaí">
+                    </div>
+                    <h3>Açaí</h3>
+                    <button class="btn-descricao" onclick="toggleDescricao(this)">Ver Descrição</button>
+                    <div class="descricao-expandida" style="display: none;">
+                        <div class="descricao-content">
+                            <h4>Tamanhos:</h4>
+                            <ul>
+                                <li>Açaí 300ml</li>
+                                <li>Açaí 500ml</li>
+                            </ul>
+                            <h4>Opcionais:</h4>
+                            <ul>
+                                <li>Leite Ninho</li>
+                                <li>Paçoca</li>
+                                <li>Sucrilhos</li>
+                                <li>Granola</li>
+                                <li>Sorvete</li>
+                                <li>Leite Condensado</li>
+                                <li>Ovomaltine</li>
+                                <li>Calda Quente</li>
+                                <li>Sonho de Valsa</li>
+                                <li>Ouro Branco</li>
+                                <li>Bis ao Leite</li>
+                                <li>Prestígio</li>
+                                <li>Creme de Ninho</li>
+                                <li>Creme de Bombom</li>
+                                <li>Nutella</li>
+                                <li>Morango</li>
+                                <li>Kiwi</li>
+                                <li>Banana</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/553438411345?text=Gostaria%20de%20pedir%20um%20Açaí" target="_blank" class="btn-whatsapp-item">
+                            <i class="fab fa-whatsapp"></i> Pedir Agora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 2. Barca de Açai -->
+                <div class="cardapio-item">
+                    <div class="cardapio-image">
+                        <img src="barcaacai.png" alt="Barca de Açaí">
+                    </div>
+                    <h3>Barca de Açaí</h3>
+                    <button class="btn-descricao" onclick="toggleDescricao(this)">Ver Descrição</button>
+                    <div class="descricao-expandida" style="display: none;">
+                        <div class="descricao-content">
+                            <p>Deliciosa barca de açaí com apresentação especial. Perfeito para compartilhar ou aproveitar sozinho!</p>
+                        </div>
+                        <a href="https://wa.me/553438411345?text=Gostaria%20de%20pedir%20uma%20Barca%20de%20Açaí" target="_blank" class="btn-whatsapp-item">
+                            <i class="fab fa-whatsapp"></i> Pedir Agora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3. Enamorada -->
+                <div class="cardapio-item">
+                    <div class="cardapio-image">
+                        <img src="enamorata.png" alt="Enamorada">
+                    </div>
+                    <h3>Enamorada</h3>
+                    <button class="btn-descricao" onclick="toggleDescricao(this)">Ver Descrição</button>
+                    <div class="descricao-expandida" style="display: none;">
+                        <div class="descricao-content">
+                            <p>Uma mistura irresistível com os melhores sabores!</p>
+                            <h4>Composto por:</h4>
+                            <ul>
+                                <li>Açaí</li>
+                                <li>Nutella</li>
+                                <li>Morango</li>
+                                <li>Leite Ninho</li>
+                                <li>Chantilly</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/553438411345?text=Gostaria%20de%20pedir%20uma%20Enamorada" target="_blank" class="btn-whatsapp-item">
+                            <i class="fab fa-whatsapp"></i> Pedir Agora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4. Marmita -->
+                <div class="cardapio-item">
+                    <div class="cardapio-image">
+                        <img src="marmita.png" alt="Marmita">
+                    </div>
+                    <h3>Marmita</h3>
+                    <button class="btn-descricao" onclick="toggleDescricao(this)">Ver Descrição</button>
+                    <div class="descricao-expandida" style="display: none;">
+                        <div class="descricao-content">
+                            <h4>3 Opcionais:</h4>
+                            <ul>
+                                <li>Nutella</li>
+                                <li>Morango</li>
+                                <li>Kiwi</li>
+                                <li>Bombom</li>
+                                <li>Confete</li>
+                                <li>Calda Quente</li>
+                                <li>Ovo Maltine</li>
+                                <li>Sorvete</li>
+                            </ul>
+                            <h4>2 Opcionais:</h4>
+                            <ul>
+                                <li>Banana</li>
+                                <li>Leite Ninho</li>
+                                <li>Paçoca</li>
+                                <li>Granola</li>
+                                <li>Sucrilhos</li>
+                                <li>Leite Condensado</li>
+                                <li>Chantilly</li>
+                                <li>Castanha</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/553438411345?text=Gostaria%20de%20pedir%20uma%20Marmita" target="_blank" class="btn-whatsapp-item">
+                            <i class="fab fa-whatsapp"></i> Pedir Agora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 5. Milk Shake Açaí -->
+                <div class="cardapio-item">
+                    <div class="cardapio-image">
+                        <img src="milkShake.png" alt="Milk Shake">
+                    </div>
+                    <h3>Milk Shake Açaí</h3>
+                    <button class="btn-descricao" onclick="toggleDescricao(this)">Ver Descrição</button>
+                    <div class="descricao-expandida" style="display: none;">
+                        <div class="descricao-content">
+                            <p>Refrescante e cremoso!</p>
+                            <h4>Ingredientes:</h4>
+                            <ul>
+                                <li>Açaí</li>
+                                <li>Cobertura de Leite Condensado</li>
+                                <li>Ovomaltine</li>
+                                <li>Morango</li>
+                                <li>Chantilly</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/553438411345?text=Gostaria%20de%20pedir%20um%20Milk%20Shake%20Açaí" target="_blank" class="btn-whatsapp-item">
+                            <i class="fab fa-whatsapp"></i> Pedir Agora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 6. Milk Shake -->
+                <div class="cardapio-item">
+                    <div class="cardapio-image">
+                        <img src="milkShake2.png" alt="Milk Shake">
+                    </div>
+                    <h3>Milk Shake</h3>
+                    <button class="btn-descricao" onclick="toggleDescricao(this)">Ver Descrição</button>
+                    <div class="descricao-expandida" style="display: none;">
+                        <div class="descricao-content">
+                            <h4>Tamanhos: 300ml e 500ml</h4>
+                            <h4>Escolha:</h4>
+                            <ul>
+                                <li>Sorvete a sua escolha</li>
+                                <li>Cobertura a sua escolha</li>
+                                <li>Castanha (opcional)</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/553438411345?text=Gostaria%20de%20pedir%20um%20Milk%20Shake" target="_blank" class="btn-whatsapp-item">
+                            <i class="fab fa-whatsapp"></i> Pedir Agora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 7. Mini Sundae -->
+                <div class="cardapio-item">
+                    <div class="cardapio-image">
+                        <img src="minuSundae.png" alt="Mini Sundae">
+                    </div>
+                    <h3>Mini Sundae</h3>
+                    <button class="btn-descricao" onclick="toggleDescricao(this)">Ver Descrição</button>
+                    <div class="descricao-expandida" style="display: none;">
+                        <div class="descricao-content">
+                            <h4>Composto por:</h4>
+                            <ul>
+                                <li>Sorvete a sua preferência</li>
+                                <li>Cobertura na sua preferência</li>
+                                <li>Castanha</li>
+                                <li>Calda Quente</li>
+                                <li>Chantilly</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/553438411345?text=Gostaria%20de%20pedir%20um%20Mini%20Sundae" target="_blank" class="btn-whatsapp-item">
+                            <i class="fab fa-whatsapp"></i> Pedir Agora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 8. Petit Gateau -->
+                <div class="cardapio-item">
+                    <div class="cardapio-image">
+                        <img src="petiGateu.png" alt="Petit Gateau">
+                    </div>
+                    <h3>Petit Gateau</h3>
+                    <button class="btn-descricao" onclick="toggleDescricao(this)">Ver Descrição</button>
+                    <div class="descricao-expandida" style="display: none;">
+                        <div class="descricao-content">
+                            <p>Delicioso bolinho quentinho acompanhado de sorvete e coberturas incríveis!</p>
+                            <h4>Composto por:</h4>
+                            <ul>
+                                <li>Sorvete a sua escolha</li>
+                                <li>Cobertura a sua preferência</li>
+                                <li>Bolinho (Petit Gateau)</li>
+                                <li>Chantilly</li>
+                                <li>Cereja</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/553438411345?text=Gostaria%20de%20pedir%20um%20Petit%20Gateau" target="_blank" class="btn-whatsapp-item">
+                            <i class="fab fa-whatsapp"></i> Pedir Agora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 9. Sorvete Zero Açúcar -->
+                <div class="cardapio-item">
+                    <div class="cardapio-image">
+                        <img src="sorvetezeroacucar.png" alt="Sorvete Zero Açúcar">
+                    </div>
+                    <h3>Sorvete Zero Açúcar</h3>
+                    <button class="btn-descricao" onclick="toggleDescricao(this)">Ver Descrição</button>
+                    <div class="descricao-expandida" style="display: none;">
+                        <div class="descricao-content">
+                            <p>Delicioso sorvete sem açúcar! Perfeito para quem quer cuidar da saúde sem abrir mão do sabor. Vários sabores disponíveis!</p>
+                        </div>
+                        <a href="https://wa.me/553438411345?text=Gostaria%20de%20pedir%20um%20Sorvete%20Zero%20Açúcar" target="_blank" class="btn-whatsapp-item">
+                            <i class="fab fa-whatsapp"></i> Pedir Agora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 10. Pote de 2L -->
+                <div class="cardapio-item">
+                    <div class="cardapio-image">
+                        <img src="sorvete2l.png" alt="Pote de 2L">
+                    </div>
+                    <h3>Pote de 2L</h3>
+                    <button class="btn-descricao" onclick="toggleDescricao(this)">Ver Descrição</button>
+                    <div class="descricao-expandida" style="display: none;">
+                        <div class="descricao-content">
+                            <p>Contamos com potes prontos e também montamos a sua escolha! Perfeito para levar para casa e compartilhar com a família.</p>
+                            <h4>Opções:</h4>
+                            <ul>
+                                <li>Potes prontos</li>
+                                <li>Montamos a sua escolha</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/553438411345?text=Gostaria%20de%20pedir%20um%20Pote%20de%202L" target="_blank" class="btn-whatsapp-item">
+                            <i class="fab fa-whatsapp"></i> Pedir Agora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 11. Sundae Máquina -->
+                <div class="cardapio-item">
+                    <div class="cardapio-image">
+                        <img src="sundaemaquina.png" alt="Sundae Máquina">
+                    </div>
+                    <h3>Sundae Máquina</h3>
+                    <button class="btn-descricao" onclick="toggleDescricao(this)">Ver Descrição</button>
+                    <div class="descricao-expandida" style="display: none;">
+                        <div class="descricao-content">
+                            <h4>Composto por:</h4>
+                            <ul>
+                                <li>Sorvete Misto, Baunilha ou Chocolate</li>
+                                <li>Cobertura a sua preferência</li>
+                                <li>Castanha</li>
+                                <li>Calda Quente</li>
+                                <li>Chantilly</li>
+                                <li>Cereja</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/553438411345?text=Gostaria%20de%20pedir%20um%20Sundae%20Máquina" target="_blank" class="btn-whatsapp-item">
+                            <i class="fab fa-whatsapp"></i> Pedir Agora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 12. Sunday -->
+                <div class="cardapio-item">
+                    <div class="cardapio-image">
+                        <img src="sunday.png" alt="Sunday">
+                    </div>
+                    <h3>Sunday</h3>
+                    <button class="btn-descricao" onclick="toggleDescricao(this)">Ver Descrição</button>
+                    <div class="descricao-expandida" style="display: none;">
+                        <div class="descricao-content">
+                            <h4>Composto por:</h4>
+                            <ul>
+                                <li>Sorvete sua preferência</li>
+                                <li>Cobertura sua preferência</li>
+                                <li>Calda Quente</li>
+                                <li>Cereja</li>
+                                <li>Confetes</li>
+                                <li>Castanha</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/553438411345?text=Gostaria%20de%20pedir%20um%20Sunday" target="_blank" class="btn-whatsapp-item">
+                            <i class="fab fa-whatsapp"></i> Pedir Agora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 13. Taça Prestígio -->
+                <div class="cardapio-item">
+                    <div class="cardapio-image">
+                        <img src="tacaprestigio.png" alt="Taça Prestígio">
+                    </div>
+                    <h3>Taça Prestígio</h3>
+                    <button class="btn-descricao" onclick="toggleDescricao(this)">Ver Descrição</button>
+                    <div class="descricao-expandida" style="display: none;">
+                        <div class="descricao-content">
+                            <p>Uma combinação especial com os melhores ingredientes!</p>
+                            <h4>Composto por:</h4>
+                            <ul>
+                                <li>Nutella</li>
+                                <li>Chantilly</li>
+                                <li>Sorvete de Prestígio</li>
+                                <li>Chocolate Prestígio</li>
+                                <li>Cereja</li>
+                                <li>Coco Ralado</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/553438411345?text=Gostaria%20de%20pedir%20uma%20Taça%20Prestígio" target="_blank" class="btn-whatsapp-item">
+                            <i class="fab fa-whatsapp"></i> Pedir Agora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 14. Taça Sonho Kids -->
+                <div class="cardapio-item">
+                    <div class="cardapio-image">
+                        <img src="tacasonhokids.png" alt="Taça Sonho Kids">
+                    </div>
+                    <h3>Taça Sonho Kids</h3>
+                    <button class="btn-descricao" onclick="toggleDescricao(this)">Ver Descrição</button>
+                    <div class="descricao-expandida" style="display: none;">
+                        <div class="descricao-content">
+                            <p>Especial para as crianças! Colorida e deliciosa!</p>
+                            <h4>Composto por:</h4>
+                            <ul>
+                                <li>Chantilly</li>
+                                <li>Sorvete de Morango e Blue Ice</li>
+                                <li>Granulado Colorido</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/553438411345?text=Gostaria%20de%20pedir%20uma%20Taça%20Sonho%20Kids" target="_blank" class="btn-whatsapp-item">
+                            <i class="fab fa-whatsapp"></i> Pedir Agora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 15. Torta Bolo -->
+                <div class="cardapio-item">
+                    <div class="cardapio-image">
+                        <img src="tortabolo.png" alt="Torta Bolo">
+                    </div>
+                    <h3>Torta Bolo</h3>
+                    <button class="btn-descricao" onclick="toggleDescricao(this)">Ver Descrição</button>
+                    <div class="descricao-expandida" style="display: none;">
+                        <div class="descricao-content">
+                            <p>Perfeita para aniversários e comemorações!</p>
+                            <h4>Composto por:</h4>
+                            <ul>
+                                <li>Sorvete a sua escolha</li>
+                                <li>Chantilly</li>
+                                <li>Decoração</li>
+                                <li>Recheio Bombom</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/553438411345?text=Gostaria%20de%20pedir%20uma%20Torta%20Bolo" target="_blank" class="btn-whatsapp-item">
+                            <i class="fab fa-whatsapp"></i> Pedir Agora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 16. Torta no Pote -->
+                <div class="cardapio-item">
+                    <div class="cardapio-image">
+                        <img src="tortanopote.png" alt="Torta no Pote">
+                    </div>
+                    <h3>Torta no Pote</h3>
+                    <button class="btn-descricao" onclick="toggleDescricao(this)">Ver Descrição</button>
+                    <div class="descricao-expandida" style="display: none;">
+                        <div class="descricao-content">
+                            <p>Tamanhos variados! Prático e delicioso!</p>
+                            <h4>Composto por:</h4>
+                            <ul>
+                                <li>Sorvete a sua escolha</li>
+                                <li>2 Recheios a sua preferência</li>
+                                <li>Decoração</li>
+                            </ul>
+                            <h4>Tamanhos: Variados</h4>
+                        </div>
+                        <a href="https://wa.me/553438411345?text=Gostaria%20de%20pedir%20uma%20Torta%20no%20Pote" target="_blank" class="btn-whatsapp-item">
+                            <i class="fab fa-whatsapp"></i> Pedir Agora
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Localização -->
+    <section id="localizacao" class="localizacao">
+        <div class="container">
+            <h2 class="section-title">Nossa Localização</h2>
+            <div class="localizacao-content">
+                <div class="localizacao-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Endereço</h3>
+                            <p>R. Gerson Coutinho da Silva, 198 - Centro, Coromandel - MG, 38550-000</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Horário de Funcionamento</h3>
+                            <p>Segunda a Sábado: 10h às 22h<br>Domingo: 12h às 20h</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Telefone</h3>
+                            <p>(34) 3841-1345</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mapa">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3741.3028464656606!2d-47.22128346706842!3d-18.474891507128!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94af419c899aaf9f%3A0xae366f538efedae2!2sSorveteria%20Del%C3%ADcia%20Gelada!5e0!3m2!1spt-BR!2sbr!4v1234567890123" 
+                            width="100%" 
+                            height="400" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2 class="section-title white">Entre em Contato</h2>
+            <p class="contato-subtitle">Faça seu pedido ou tire suas dúvidas pelo WhatsApp</p>
+            <a href="https://wa.me/553438411345?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido" 
+               class="btn btn-whatsapp" 
+               target="_blank"
+               rel="noopener noreferrer">
+                <i class="fab fa-whatsapp"></i>
+                Fale Conosco no WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-ice-cream"></i>
+                    <span>Delícia Gelada</span>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Delícia Gelada. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Flutuante -->
+    <a href="https://wa.me/553438411345?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido" 
+       class="whatsapp-float" 
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="main.js"></script>
+</body>
+</html>
